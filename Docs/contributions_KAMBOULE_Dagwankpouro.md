@@ -76,6 +76,15 @@ Points d'amélioration :
 ```bash
 # Générer automatiquement
 git log --author="Nom" --pretty=format:"%h - %an, %ar : %s" --since="3 weeks ago"
+
+ff4be7d - dkamboule, 2 minutes ago : Ajout du rapport final et contribution individuelles
+2e31507 - dkamboule, 76 minutes ago : Update README.md
+33429b6 - dkamboule, 2 hours ago : Create README.md
+2d076dd - dkamboule, 2 weeks ago : Modification du module Visualisation et ajout des fichiers run.jl et Projet.toml
+c318289 - dkamboule, 2 weeks ago : Modification de la documentation des modules d'analyse, de visualisation, de rapport et de l'interface main
+fc8b3d8 - dkamboule, 2 weeks ago : Modification des modules d'analyse, de visualisation, de rapport et de l'interface main
+a3eeee7 - dkamboule, 3 weeks ago : Documentation des modules d'analyse, de visualisation, de rapport et de l'interface main
+
 ```
 
 
