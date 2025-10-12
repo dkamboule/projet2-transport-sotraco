@@ -14,7 +14,7 @@ Responsabilités principales : \_********
 - visualisation.jl : Graphiques et tableaux
 - rapports.jl : Génération de rapports
 - main.jl : Interface utilisateur
-2. Pourcentage de ma contribution : \_50 %
+2. Pourcentage de ma contribution : \_60 %
 
 3. Temps consacré au projet : 6heures/semaine\_36 heures
 
@@ -48,9 +48,9 @@ Nom de votre partenaire : COMPAORE \_Abdoul Bassy Oumar
 
 | Critère                 | Note /10        | Commentaire                                                   |
 | ----------------------- | --------------- | ---------------- ---------------------------------------------|
-| Contribution technique  | \10\10_\_        | Il a de developer les modules à sa charge                    |
-| Respect des engagements | \_10\_10\_      | Il a recpecté le calendrier de travail                       |
-| Communication           | \10_\_10\_      | Une très bonne communication entre nous                        |
+| Contribution technique  | \8\10_\_        | Il n'a pas pu réaliser la vidéo et l'auto évaluation          |
+| Respect des engagements | \_10\_10\_      | Il a recpecté le calendrier de travail                        |
+| Communication           | \10_\_10\_      | Une très bonne communication entre nous                       |
 | Qualité du code         | \_9\_10\_       | Un code est toujours améliorable                              |
 | Esprit d'équipe         | \10_\_10\_      | sens du travail bien fait, bonne écoute, critique constructive|
 
